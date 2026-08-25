@@ -1,0 +1,18 @@
+{
+  "name": "folio-racing-game",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.17.3",
+    "gsap": "^3.13.0",
+    "three": "^0.183.2",
+    "vite": "^7.2.4"
+  },
+  "devDependencies": {}
+}
